@@ -1,7 +1,5 @@
 `V2Ray` 是類似於 `Shadowsocks` 的代理軟件,可以實現科學的 `Internet` 訪問.通常稱為GFW.與 `SS` 和 `SSR` 相比,`V2Ray` 更強大,並且不太可能被 `GFW` 阻止.
 
-<!-- more -->
-
 ## 安裝 `V2Ray`
 
 ```
